@@ -1,5 +1,3 @@
-# Apple Appstore
-
 ## Create the app
 
 To create the app we can use the fastlane produce command
@@ -14,7 +12,7 @@ fastlane produce create --username <apple_id> \
                         --itc_team_name <team name>
 ```
 
-Create the certificates and provisioning profiles
+## Create the certificates and provisioning profiles
 
 ```
 fastlane match appstore --git_url <repository> \
